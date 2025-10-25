@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Assignment 6 — JavaScript Basics (DOM & Events)</title>
+  <link rel="stylesheet" href="design.css">
+</head>
+<body>
+  <header>
+    <h1>JavaScript Basics — DOM Manipulation & Events</h1>
+    <p class="meta">Student: Serikkali Beknur — Group: SE-2425</p>
+  </header>
+
+  <main>
+    <section id="part1">
+      <h2>Part 1. Introduction to JavaScript</h2>
+
+      <div class="task" id="task0">
+        <h3>Task 0 — First Script</h3>
+        <p>Open the console to see printed name and group.</p>
+      </div>
+
+      <div class="task" id="task1">
+        <h3>Task 1 — Variables & Operators</h3>
+        <button id="show-vars">Show console output for variables</button>
+      </div>
+    </section>
+
+    <section id="part2">
+      <h2>Part 2. DOM Manipulation</h2>
+
+      <div class="task" id="task2">
+        <h3>Task 2 — Changing Content</h3>
+        <p id="para">This is the original paragraph text.</p>
+        <button id="change-text">Change paragraph text</button>
+      </div>
+
+      <div class="task" id="task3">
+        <h3>Task 3 — Changing Styles</h3>
+        <div id="color-box" class="box">Style me!</div>
+        <button id="bg-change">Change background</button>
+        <button id="fs-change">Increase font size</button>
+      </div>
+
+      <div class="task" id="task4">
+        <h3>Task 4 — Creating & Removing Elements</h3>
+        <ul id="items-list">
+          <li>Item 1</li>
+          <li>Item 2</li>
+        </ul>
+        <button id="add-item">Add Item</button>
+        <button id="remove-item">Remove Item</button>
+      </div>
+    </section>
+
+    <section id="part3">
+      <h2>Part 3. Events</h2>
+
+      <div class="task" id="task5">
+        <h3>Task 5 — Mouse Events</h3>
+        <div id="hover-box" class="hover-box">Hover over me</div>
+      </div>
+
+      <div class="task" id="task6">
+        <h3>Task 6 — Keyboard Events</h3>
+        <input id="text-input" placeholder="Type here..." />
+        <p>Current value: <span id="live-value"></span></p>
+      </div>
+
+      <div class="task" id="task7">
+        <h3>Task 7 — Form Validation</h3>
+        <form id="sample-form" novalidate>
+          <label>Name: <input type="text" id="name"></label><br>
+          <label>Email: <input type="email" id="email"></label><br>
+          <label>Password: <input type="password" id="password"></label><br>
+          <button type="submit">Submit</button>
+          <p id="form-error" class="error"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="part4">
+      <h2>Part 4. Mini Project — Interactive To-Do List</h2>
+
+      <div class="task" id="task8">
+        <h3>Task 8 — To-Do App</h3>
+        <input id="task-text" placeholder="New task..." />
+        <button id="add-task">Add Task</button>
+        <ul id="todo-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

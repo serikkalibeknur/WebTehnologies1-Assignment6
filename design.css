@@ -1,0 +1,28 @@
+:root {
+  --accent: #3b82f6;
+  --muted: #666;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 18px;
+  line-height: 1.4;
+  color: #222;
+}
+header h1 { margin: 0 0 6px 0; }
+.meta { color: var(--muted); margin-bottom: 14px; }
+section { border-top: 1px solid #ddd; padding-top: 14px; margin-top: 14px; }
+.task { margin: 12px 0; padding: 10px; background:#fafafa; border-radius:6px;}
+.box, .hover-box {
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+#color-box { background: #eef; }
+.hover-box { background: #efe; }
+button { margin: 6px 6px 0 0; padding: 6px 10px; cursor: pointer; border-radius:4px; border:1px solid #ccc; }
+input { padding: 6px; margin: 6px 0; }
+.error { color: #b00020; }
+.completed { text-decoration: line-through; color: #999; }
+#todo-list li { margin: 6px 0; }
